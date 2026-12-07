@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Vitória! 👋
 
-<!--
-**vitoriabya91-lang/vitoriabya91-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity Student
+🛡️ Interested in Blue Team and SOC Operations
+🐧 Currently learning Linux and Computer Networks
+🔐 Interested in Information Security and Threat Detection
 
-Here are some ideas to get you started:
+Currently Studying
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux
+- Computer Networks
+- Cybersecurity Fundamentals
+- Defensive Security
+
+My Goals
+
+- Build practical cybersecurity projects
+- Develop my Linux and networking skills
+- Learn security monitoring and threat detection
+- Start my career in Cybersecurity
+
+Languages
+
+- Portuguese: Native
+- English: Beginner
+- Spanish: Beginner
+
+---
+
+Learning every day, one step at a time. 🚀
